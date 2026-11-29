@@ -1,0 +1,55 @@
+figure,panel,axis,tick_pt,tick_label
+Figure 1,scatter,x,85.671,0
+Figure 1,scatter,x,107.896,1
+Figure 1,scatter,x,130.120,2
+Figure 1,scatter,x,152.345,3
+Figure 1,scatter,x,174.570,4
+Figure 1,scatter,x,196.794,5
+Figure 1,scatter,x,219.018,6
+Figure 1,scatter,x,241.243,7
+Figure 1,scatter,x,263.466,8
+Figure 1,scatter,x,285.691,9
+Figure 1,scatter,y,212.318,9
+Figure 1,scatter,y,228.889,8
+Figure 1,scatter,y,245.460,7
+Figure 1,scatter,y,262.033,6
+Figure 1,scatter,y,278.604,5
+Figure 1,scatter,y,295.175,4
+Figure 1,scatter,y,311.746,3
+Figure 1,scatter,y,328.318,2
+Figure 1,scatter,y,344.889,1
+Figure 1,scatter,y,361.461,0
+Figure 4,scatter,x,102.362,-1
+Figure 4,scatter,x,120.319,-0.75
+Figure 4,scatter,x,138.276,-0.5
+Figure 4,scatter,x,156.233,-0.25
+Figure 4,scatter,x,174.190,0
+Figure 4,scatter,x,192.147,0.25
+Figure 4,scatter,x,210.104,0.5
+Figure 4,scatter,x,228.061,0.75
+Figure 4,scatter,x,246.018,1
+Figure 4,scatter,y,80.477,1
+Figure 4,scatter,y,97.201,0.75
+Figure 4,scatter,y,113.926,0.5
+Figure 4,scatter,y,130.649,0.25
+Figure 4,scatter,y,147.374,0
+Figure 4,scatter,y,164.097,-0.25
+Figure 4,scatter,y,180.820,-0.5
+Figure 4,scatter,y,197.544,-0.75
+Figure 4,scatter,y,214.268,-1
+Figure 5,a,y,78.479,2
+Figure 5,a,y,93.712,1
+Figure 5,a,y,108.945,0
+Figure 5,a,y,124.178,-1
+Figure 5,b,y,170.573,3
+Figure 5,b,y,186.720,2
+Figure 5,b,y,202.869,1
+Figure 5,b,y,219.017,0
+Figure 8,group a,y,389.333,2
+Figure 8,group a,y,403.380,1
+Figure 8,group a,y,417.427,0
+Figure 8,group a,y,431.473,-1
+Figure 8,group a,y,445.519,-2
+Figure 8,group b,y,490.486,2
+Figure 8,group b,y,513.368,0
+Figure 8,group b,y,536.250,-2

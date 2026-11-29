@@ -1,0 +1,6 @@
+rngdetect screen (CPU, default matchers: ordered, sorted, trend; --jobs 1; main index, 26489 streams, 1104 seeds)
+input file | sequences | hits
+figure1_scatter.csv | 4 | 0
+figure5_bars.csv | 2 | 0
+figure8_lines.csv | 2 | 0
+table1.csv | 1 | 0
